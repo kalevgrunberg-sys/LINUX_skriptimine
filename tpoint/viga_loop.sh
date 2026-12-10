@@ -1,0 +1,10 @@
+#!/bin/bash
+# Skript mis vea tõttu jääb igavesti luupima
+
+a=10
+
+until [ $a -lt 10 ]
+do
+	echo $a
+	a=$( expr $a + 1 )
+done
